@@ -1,0 +1,17 @@
+{
+  "name": "pdfsplitter",
+  "version": "1.0.0",
+  "description": "Split PDF pages into individual PDF files",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "extract": "node extract.js"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "fs-extra": "^11.1.1"
+  },
+  "keywords": ["pdf", "split", "pages"],
+  "author": "",
+  "license": "MIT"
+}
